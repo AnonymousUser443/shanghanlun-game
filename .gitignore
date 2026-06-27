@@ -1,0 +1,21 @@
+# CodeWhale 内部文件
+.codewhale/
+
+# 系统文件
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 临时文件
+*.tmp
+*.log
+
+# 系统缓存
+%SystemDrive%/
+
+# 非音效文件
+*.pkf
